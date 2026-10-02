@@ -259,7 +259,7 @@ export default function GastroPage() {
       </section>
 
       {/* ━━━ S6: OLYMPUS CV-290 장비 소개 ━━━ */}
-      <section className="bg-white" ref={s6.ref}>
+      <section className="bg-white overflow-x-clip" ref={s6.ref}>
         <div className="max-w-[1280px] mx-auto px-5 lg:px-12" style={{ paddingTop: 80, paddingBottom: 80 }}>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             {/* 왼쪽: 사진 */}
