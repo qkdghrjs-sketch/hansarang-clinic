@@ -71,7 +71,7 @@ const STEPS = [
 const MEDICAL_AID_ROWS = [
   { item: "골밀도 검사", target: "만 66세 여성" },
   { item: "인지기능장애", target: "만 66세 이상 2년마다" },
-  { item: "정신건강검사(우울증)", target: "만 70세" },
+  { item: "정신건강검사(우울증)", target: "66~69세 1회(60~65세에 받지 않은 경우), 70~79세 1회" },
   { item: "생활습관평가", target: "만 70세" },
   { item: "노인신체기능검사", target: "만 66, 70, 80세" },
 ];
@@ -139,7 +139,7 @@ export default function LifecyclePage() {
         <div className="max-w-[1280px] mx-auto px-5 lg:px-12" style={{ paddingTop: 80, paddingBottom: 80 }}>
 
           <DetailRow title="대상자 선정" org="(국민건강보험공단)" visible={s3.v} delay={0}>
-            <p style={tx}>생애전환기 건강진단 대상자는 <strong style={BD}>건강보험가입자 또는 피부양자 및 의료급여수급자</strong> 입니다.</p>
+            <p style={tx}>건강보험 가입자와 피부양자의 생애전환기 건강진단은 2018년부터 <strong style={BD}>일반건강검진에 통합</strong>되었습니다. 의료급여 수급자는 <strong style={BD}>66세 이상</strong>이 의료급여생애전환기검진 대상입니다.</p>
             <p style={{ ...tx, marginTop: 12 }}>의료급여 수급자에 대한 사업 수행주체는 지방자치단체이며 공단에서 수탁 운영 중입니다.</p>
           </DetailRow>
 
@@ -150,7 +150,7 @@ export default function LifecyclePage() {
           <DetailRow title="검진항목" org="(검진기관)" visible={s3.v} delay={0.2}>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-0">
               <BL items={["신장 및 체중", "허리둘레", "시력, 청력 진찰 및 상담"]} />
-              <BL items={["암검진", "골밀도검사 (만 66세 여성)", "노인신체기능검사", "낙상검사 (하지기능, 평형성)", "인지기능장애 검사"]} />
+              <BL items={["암검진", "골밀도검사 (54·60·66세 여성)", "노인신체기능검사", "낙상검사 (하지기능, 평형성)", "인지기능장애 검사"]} />
             </div>
             <InfoBox>
               <BL items={[
